@@ -2,6 +2,14 @@
 
 АО «Сетевая компания» · Журнал ремонтов
 
+**Цель** — проверить сохранность ремонта при перезапуске API.
+
+**Инструменты** — .NET 10, EF Core 10 и PostgreSQL 19.0.
+
+**Файлы** · [AppDbContext.cs](../../backend/Data/AppDbContext.cs) · [Migrations](../../backend/Migrations) · [Ticket.cs](../../backend/Models/Ticket.cs) · [Program.cs](../../backend/Program.cs)
+
+## Ход работы и проверка
+
 Миграция InitialCreate применена в новой базе ps_app. POST 201, оба PATCH 200. После остановки и запуска API GET /api/tickets/1 вернул 200. SQL после перезапуска совпал с ответом.
 
 ```json
@@ -24,4 +32,4 @@
 
 Для локальной работы подходит переменная ConnectionStrings__Default или user-secrets. Секреты исключаются из Git и из снимков.
 
-[К перечню работ](README.md) · Первый коммит этапа `e1f04a7`
+[К перечню работ](README.md) · [Первый коммит этапа · e1f04a7](https://github.com/kanekiwebcs/ris-web-2026/commit/e1f04a76653dd932e1cf37bcc3523ec09d2128cd)

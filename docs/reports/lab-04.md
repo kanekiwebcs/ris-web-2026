@@ -2,6 +2,14 @@
 
 АО «Сетевая компания» · Журнал ремонтов
 
+**Цель** — открывать форму по прямой ссылке, сохраняя общую шапку.
+
+**Инструменты** — Node.js 26.13.1, Vue 3.5.47 и Vite 8.4.2.
+
+**Файлы** · [router.js](../../frontend/src/router.js) · [ticketsStore.js](../../frontend/src/ticketsStore.js) · [AppHeader.vue](../../frontend/src/components/AppHeader.vue) · [TicketTable.vue](../../frontend/src/components/TicketTable.vue) · [TicketList.vue](../../frontend/src/pages/TicketList.vue) · [TicketNew.vue](../../frontend/src/pages/TicketNew.vue) · [Login.vue](../../frontend/src/pages/Login.vue)
+
+## Ход работы и проверка
+
 Маршруты /, /login и /new заданы в src/router.js. AppHeader общий. TicketTable получает строки через props. Прямой вход на /login показал форму входа.
 
 ```text
@@ -38,8 +46,8 @@ RouterView указывает, куда подставить компонент 
 
 Владельцем массива является родитель или хранилище. Изменение вложенной строки из таблицы даст побочный эффект, который трудно отследить.
 
-### К устной защите
+## К устной защите
 
 Маршрут /new открывает страницу в браузере. POST создаёт запись на сервере. Данные принадлежат хранилищу. Таблица получает их через props. При смене страницы заменяется только содержимое RouterView, поэтому шапка остаётся.
 
-[К перечню работ](README.md) · Первый коммит этапа `31824f5`
+[К перечню работ](README.md) · [Первый коммит этапа · 31824f5](https://github.com/kanekiwebcs/ris-web-2026/commit/31824f5da5e4084239102cebfa4be78f89920c97)
