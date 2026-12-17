@@ -13,4 +13,4 @@ onMounted(load)
 <aside v-else-if="error" class="error">{{error}} <button @click="load">Повторить</button></aside>
 <aside v-else-if="!tickets.length">Пока нет записей</aside>
 <template v-else><label>Поиск по журналу<input v-model="term" placeholder="Номер, дефект или описание"></label>
-<TicketTable v-if="filtered.length" :rows="filtered"/><p v-else>Совпадений нет</p></template></template>
+<TicketTable v-if="filtered.length" :items="filtered"/><p v-else>Совпадений нет</p></template></template>

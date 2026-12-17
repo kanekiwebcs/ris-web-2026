@@ -1,1 +1,1 @@
-public static class Project { public const string Name="Заречье · Журнал ремонтов"; }
+public static class Project { public const string Name="АО «Сетевая компания» · Журнал ремонтов"; }
