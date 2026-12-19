@@ -1,4 +1,14 @@
 BEGIN;
+INSERT INTO roles(code, name) VALUES
+    ('Dispatcher', 'Диспетчер'),
+    ('Engineer', 'Мастер'),
+    ('Manager', 'Руководитель');
+INSERT INTO statuses(code, name) VALUES
+    ('New', 'Новая'),
+    ('InProgress', 'В ремонте'),
+    ('Closed', 'Закрыта'),
+    ('Cancelled', 'Отменена');
+
 INSERT INTO sites(name) VALUES ('ПС Речная');
 INSERT INTO sites(name) VALUES ('ПС Южная');
 INSERT INTO sites(name) VALUES ('ПС Сосновая');
